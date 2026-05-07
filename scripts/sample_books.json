@@ -1,0 +1,6 @@
+[
+  {"title": "1984", "author_name": "George Orwell", "genre": "Fiction", "published_year": 1949, "isbn": "978-0451524935"},
+  {"title": "Brave New World", "author_name": "Aldous Huxley", "genre": "Fiction", "published_year": 1932},
+  {"title": "A Brief History of Time", "author_name": "Stephen Hawking", "genre": "Science", "published_year": 1988},
+  {"title": "Sapiens", "author_name": "Yuval Noah Harari", "genre": "History", "published_year": 2011}
+]
